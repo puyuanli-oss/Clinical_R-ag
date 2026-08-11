@@ -1,0 +1,7 @@
+{
+  "disclaimer": "Synthetic demonstration only; not for clinical use.",
+  "patient_id": "SYNTH-P001",
+  "summary": "The fictional patient underwent a robot-assisted right total hip arthroplasty.",
+  "source": "synthetic_clinical_note.txt",
+  "evidence_quote": "the patient underwent a fictional robot-assisted right total hip arthroplasty"
+}

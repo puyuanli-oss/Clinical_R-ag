@@ -1,0 +1,8 @@
+numpy>=1.26,<3
+torch>=2.2
+sentence-transformers>=5.0,<6
+transformers>=4.45,<6
+chromadb>=1.0,<2
+pypdf>=5,<7
+openai>=1.54,<3
+anthropic>=0.40,<1

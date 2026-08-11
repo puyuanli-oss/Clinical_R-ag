@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clinical-rag-fixed"
+version = "3.1.0"
+description = "Division-based ward-round prompting on token-safe grounded clinical RAG"
+requires-python = ">=3.9"
+dependencies = [
+  "numpy>=1.26,<3",
+  "torch>=2.2",
+  "sentence-transformers>=5.0,<6",
+  "transformers>=4.45,<6",
+  "chromadb>=1.0,<2",
+  "pypdf>=5,<7",
+  "openai>=1.54,<3",
+  "anthropic>=0.40,<1",
+]
+
+[project.scripts]
+clinical-rag = "clinical_rag.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["clinical_rag*"]

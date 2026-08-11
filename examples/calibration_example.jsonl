@@ -1,0 +1,6 @@
+# Demonstration only. Replace every line with examples from your actual clinical collection.
+{"question":"患者接受了什么手术？","passage":"患者在全身麻醉下行机器人辅助全髋关节置换术。","relevant":true}
+{"question":"患者接受了什么手术？","passage":"术前给予患者焦虑评估与心理护理。","relevant":false}
+{"question":"主要康复训练是什么？","passage":"患者每日进行渐进性下肢肌力训练和步行训练。","relevant":true}
+{"question":"主要康复训练是什么？","passage":"实验室检查显示血红蛋白水平正常。","relevant":false}
+

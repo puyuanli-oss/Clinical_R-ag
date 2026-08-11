@@ -1,0 +1,11 @@
+FICTIONAL DEMONSTRATION RECORD - NOT REAL PATIENT DATA
+
+Patient ID: SYNTH-P001
+Encounter ID: SYNTH-E001
+Division: Orthopedics (04.03)
+
+The fictional patient was evaluated after a fall. Imaging showed a right
+femoral-neck fracture. Following multidisciplinary review, the patient
+underwent a fictional robot-assisted right total hip arthroplasty. The
+postoperative plan included routine monitoring, mobility assessment, and
+rehabilitation evaluation.

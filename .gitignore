@@ -1,0 +1,18 @@
+
+# Local Python/runtime files
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.env.*
+*.log
+rag_library/
+rag_library_test_pdf/
+
+# Private/local clinical inputs and generated outputs
+papers/*
+!papers/README.md
+eflow_professional_clinical_answer.txt
+professional_rag_evidence.txt

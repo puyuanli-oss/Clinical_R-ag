@@ -1,0 +1,8 @@
+{
+  "patient_id": "SYNTH-P001",
+  "encounter_id": "SYNTH-E001",
+  "event_time": "2026-08-05T06:20:00-04:00",
+  "source_kind": "synthetic_progress_note",
+  "division_code": "04.03",
+  "document_status": "active"
+}

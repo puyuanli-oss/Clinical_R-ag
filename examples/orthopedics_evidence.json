@@ -1,0 +1,38 @@
+[
+  {
+    "text": "Open reduction and internal fixation of the left distal femur was completed.",
+    "metadata": {
+      "source": "operative-note.txt",
+      "source_kind": "operative_note",
+      "patient_id": "SYNTH-P001",
+      "encounter_id": "SYNTH-E001",
+      "event_time": "2026-08-03T10:00:00-04:00",
+      "division_code": "04.03",
+      "ward_round_facet": "procedure_and_postoperative_day"
+    }
+  },
+  {
+    "text": "Left foot warm, pedal pulse palpable, sensation intact, able to move toes.",
+    "metadata": {
+      "source": "progress-note.txt",
+      "source_kind": "progress_note",
+      "patient_id": "SYNTH-P001",
+      "encounter_id": "SYNTH-E001",
+      "event_time": "2026-08-05T06:20:00-04:00",
+      "division_code": "04.03",
+      "ward_round_facet": "distal_neurovascular_status"
+    }
+  },
+  {
+    "text": "Patient transferred to chair with assistance. Weight-bearing order not documented.",
+    "metadata": {
+      "source": "physiotherapy-note.txt",
+      "source_kind": "physiotherapy_note",
+      "patient_id": "SYNTH-P001",
+      "encounter_id": "SYNTH-E001",
+      "event_time": "2026-08-04T15:30:00-04:00",
+      "division_code": "04.03",
+      "ward_round_facet": "mobility_and_rehabilitation"
+    }
+  }
+]
